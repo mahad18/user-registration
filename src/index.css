@@ -1,0 +1,79 @@
+/* Container */
+.app-container {
+  padding: 20px;
+  font-family: sans-serif;
+  background-color: #f3f3f3;
+  min-height: 100vh;
+}
+
+/* Heading */
+.app-container h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  width: 300px;
+}
+
+.form-container input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form-container button {
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background-color: #0056b3;
+}
+
+/* Cards container */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+/* Individual card */
+.card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: white;
+  padding: 16px;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card button {
+  margin-top: auto;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #e74c3c;
+  color: white;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background-color: #c0392b;
+}
